@@ -1,0 +1,7 @@
+{
+  "name": "AI Crop Disease Detector",
+  "description": "Identify plant diseases from images using Google Gemini AI. Get instant diagnosis, treatment steps, and preventive measures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
